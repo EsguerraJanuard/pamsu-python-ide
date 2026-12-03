@@ -1,1 +1,1 @@
- 
+ An integrity-focused Python IDE and classroom management system designed for university programming courses. Built with React, Tailwind CSS, FastAPI, and PostgreSQL to run sandboxed code via Judge0, enforce AST structural checks, and support guided learning with an AI tutor.
